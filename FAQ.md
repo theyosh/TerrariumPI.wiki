@@ -1,4 +1,7 @@
 # FAQ
 
+## What is the default login
+The default login name is 'admin' with password 'password'. Make sure you change it after installation
+
 ## How to restart TerrariumPI
 Login with the user 'pi'. Run the command 'screen -r'. This will give a new terminal. Press 'Ctrl+c' and wait 10 seconds.
