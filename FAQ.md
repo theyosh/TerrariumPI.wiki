@@ -5,3 +5,6 @@ The default login name is 'admin' with password 'password'. Make sure you change
 
 ## How to restart TerrariumPI
 Login with the user 'pi'. Run the command 'screen -r'. This will give a new terminal. Press 'Ctrl+c' and wait 10 seconds.
+
+## How to debug TerrariumPI
+Login with the user 'pi'. Run the command 'screen -r'. This will give a new terminal. Here there could be errors.
