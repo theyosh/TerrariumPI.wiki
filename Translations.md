@@ -1,5 +1,7 @@
 TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net/). In order to add or update a translation use the following steps.
 
+## Creating new translation
+
 1. Create your own [fork](https://help.github.com/articles/fork-a-repo/)
 2. Open the source language file from: `locales/terrariumpi.pot` with PO Editor and select your language
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/StartTranslating.png?raw=true)
@@ -8,5 +10,16 @@ TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net
 4. Save/export the translation to the following location: `locales/[language]_[LOCALE]/LC_MESSAGES/` using two letter codes. With the filename `terrariumpi.mo` and `terrariumpi.po`
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/TranslatingExport.png?raw=true)
 5. Restart TerrariumPI and check if the new language is available at the System Settings page
+
+## Updating translation
+
+1. Update your fork with master branche
+2. Open the existing translation file at location: `locales/[language]_[LOCALE]/LC_MESSAGES/terrariumpi.po`
+3. In PO Edit go to menu `Catalog` -> `Update from POT file` and select the POT file at location: `locales/terrariumpi.pot`
+4. Add or update your translations
+![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Translating.png?raw=true)
+5. Save/export the translation to the following location: `locales/[language]_[LOCALE]/LC_MESSAGES/` using two letter codes. With the filename `terrariumpi.mo` and `terrariumpi.po`
+![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/TranslatingExport.png?raw=true)
+6. Restart TerrariumPI and check if the new language is available at the System Settings page
 
 When happy, sent a [pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) back and I can add the new translation.
