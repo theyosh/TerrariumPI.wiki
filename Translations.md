@@ -16,6 +16,8 @@ TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net
 1. Update your fork with master branche
 2. Open the existing translation file at location: `locales/[language]_[LOCALE]/LC_MESSAGES/terrariumpi.po`
 3. In PO Edit go to menu `Catalog` -> `Update from POT file` and select the POT file at location: `locales/terrariumpi.pot`
+![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/UpdateTranslation.png?raw=true)
+![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/ImportNewTranslations.png?raw=true)
 4. Add or update your translations
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Translating.png?raw=true)
 5. Save/export the translation to the following location: `locales/[language]_[LOCALE]/LC_MESSAGES/` using two letter codes. With the filename `terrariumpi.mo` and `terrariumpi.po`
