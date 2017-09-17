@@ -9,7 +9,7 @@ TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Translating.png?raw=true)
 4. Save/export the translation to the following location: `locales/[language]_[LOCALE]/LC_MESSAGES/` using two letter codes. With the filename `terrariumpi.mo` and `terrariumpi.po`
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/TranslatingExport.png?raw=true)
-5. Restart TerrariumPI and check if the new language is available at the System Settings page
+5. [Restart TerrariumPI](https://github.com/theyosh/TerrariumPI/wiki/FAQ#how-to-restart-terrariumpi) and check if the new language is available at the System Settings page
 
 ## Updating translation
 
@@ -22,6 +22,6 @@ TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Translating.png?raw=true)
 5. Save/export the translation to the following location: `locales/[language]_[LOCALE]/LC_MESSAGES/` using two letter codes. With the filename `terrariumpi.mo` and `terrariumpi.po`
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/TranslatingExport.png?raw=true)
-6. Restart TerrariumPI and check if the new language is available at the System Settings page
+6. [Restart TerrariumPI](https://github.com/theyosh/TerrariumPI/wiki/FAQ#how-to-restart-terrariumpi) and check if the new language is available at the System Settings page
 
 When happy, sent a [pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) back and I can add the new translation.
