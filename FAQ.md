@@ -6,3 +6,6 @@ Login with the user 'pi'. Run the command 'screen -r'. This will give a new term
 
 ## How to debug TerrariumPI
 Login with the user 'pi'. Run the command 'screen -r'. This will give a new terminal. Here there could be errors.
+
+## How to translate
+See the [Translation](https://github.com/theyosh/TerrariumPI/wiki/Translations) page for creating a new translation
