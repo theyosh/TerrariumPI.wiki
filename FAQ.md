@@ -6,10 +6,14 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 1. Login with the user 'pi'. 
 2. Run the command 'screen -r'. This will give a new terminal. 
 3. Press 'Ctrl+c' and wait 10 seconds. 
-4. Use 'Ctrl+a d' to close the screensession
+4. Use 'Ctrl+a d' to close the screen session and logout of your Pi
 
 ## How to debug TerrariumPI
-Login with the user 'pi'. Run the command 'screen -r'. This will give a new terminal. Here there could be errors. Use 'Ctrl+a d' to close the screensession
+The software is running in a [screen session](https://linux.die.net/man/1/screen)
+1. Login with the user 'pi'. 
+2. Run the command 'screen -r'. This will give a new terminal. 
+3. Here there could be errors. Mail them or make an issue with the contents of the error.
+4. Use 'Ctrl+a d' to close the screen session and logout of your Pi
 
 ## How to translate
 See the [Translation](https://github.com/theyosh/TerrariumPI/wiki/Translations) page for creating a new translation
