@@ -18,12 +18,14 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 ## How to translate
 See the [Translation](https://github.com/theyosh/TerrariumPI/wiki/Translations) page for creating a new translation
 
-## How to test a DHT22 or DHT11 sensor
+## How to test a DHT11, DHT22 or AM2303 sensor
 After [installation](https://github.com/theyosh/TerrariumPI#installation) of TerrariumPI there is a folder called 'Adafruit_Python_DHT' in the 'pi' user home folder. Enter the examples folder for a simple test script.
 
 1. `cd ~/Adafruit_Python_DHT/examples`
 2. `./AdafruitDHT.py 22 24`
 3. `Temp=21.6*  Humidity=70.6%`
 
-Where value 22 is one of: 11 for DHT11 sensor, 22 for DHT22 sensor and 2302. And 24 is the value of the pin number in BCM mode https://pinout.xyz/
+Where value 22 is one of: 11 for DHT11 sensor, 22 for DHT22 sensor and 2302 for AM2303 sensor. 
+And 24 is the value of the pin number in BCM mode https://pinout.xyz/
+
 If the output is out of range, for example humidity is above 100%, this is an indication that the sensor is not working properly and can have a hardware failure. This has to be solved first before using it with TerrariumPI.
