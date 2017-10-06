@@ -15,6 +15,20 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 3. Here there could be errors. Mail them or make an issue with the contents of the error.
 4. Use 'Ctrl+a' and then a single 'd' to close the screen session and logout of your Pi
 
+## Increase logging
+TerrariumPI log all actions in a log file at `log/terrariumpi.log`. By default it logs INFO, WARNING and ERROR messages. In order to get debug messages change the file: `logging.conf` and change  
+
+[handler_fileHandler]  
+class=logging.handlers.TimedRotatingFileHandler  
+level=INFO  
+
+to  
+[handler_fileHandler]  
+class=logging.handlers.TimedRotatingFileHandler  
+level=**DEBUG**  
+
+And restart TerrariumPI
+
 ## How to translate
 See the [Translation](https://github.com/theyosh/TerrariumPI/wiki/Translations) page for creating a new translation
 
