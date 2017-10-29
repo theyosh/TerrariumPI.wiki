@@ -1,6 +1,18 @@
 ## What is the default login
 The default login name is 'admin' with password 'password'. Make sure you change it after installation at the system setting page.
 
+## How to stop TerrariumPI
+The software is running in a [screen session](https://linux.die.net/man/1/screen)
+1. Login with the user 'pi'. 
+2. Run the command 'screen -r'. This will give a new terminal. 
+3. Press 'Ctrl+c' twice within 10 seconds.
+
+## How to start TerrariumPI
+The software is running in a [screen session](https://linux.die.net/man/1/screen)
+1. Login with the user 'pi'. 
+2. Go to the installation directory `cd ~/TerrariumPi`
+3. Start with `sudo ./start.sh`
+
 ## How to restart TerrariumPI
 The software is running in a [screen session](https://linux.die.net/man/1/screen)
 1. Login with the user 'pi'. 
