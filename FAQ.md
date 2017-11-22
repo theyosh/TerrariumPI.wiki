@@ -6,6 +6,7 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 1. Login with the user 'pi'. 
 2. Run the command 'screen -r'. This will give a new terminal. 
 3. Press 'Ctrl+c' twice within 10 seconds.
+![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
 ## How to start TerrariumPI
 The software is running in a [screen session](https://linux.die.net/man/1/screen)
@@ -19,6 +20,7 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 2. Run the command 'screen -r'. This will give a new terminal. 
 3. Press 'Ctrl+c' and wait 10 seconds. 
 4. Use 'Ctrl+a' and then a single 'd' to close the screen session and logout of your Pi
+![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
 ## How to debug TerrariumPI
 The software is running in a [screen session](https://linux.die.net/man/1/screen)
@@ -26,18 +28,19 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 2. Run the command 'screen -r'. This will give a new terminal. 
 3. Here there could be errors. Mail them or make an issue with the contents of the error.
 4. Use 'Ctrl+a' and then a single 'd' to close the screen session and logout of your Pi
+![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
 ## Increase logging
 TerrariumPI log all actions in a log file at `log/terrariumpi.log`. By default it logs INFO, WARNING and ERROR messages. In order to get debug messages change the file: `logging.conf` and change  
 
-[handler_fileHandler]  
-class=logging.handlers.TimedRotatingFileHandler  
-level=INFO  
+> [handler_fileHandler]  
+> class=logging.handlers.TimedRotatingFileHandler  
+> level=INFO  
 
 to  
-[handler_fileHandler]  
-class=logging.handlers.TimedRotatingFileHandler  
-level=**DEBUG**  
+> [handler_fileHandler]  
+> class=logging.handlers.TimedRotatingFileHandler  
+> level=**DEBUG**  
 
 And restart TerrariumPI
 
