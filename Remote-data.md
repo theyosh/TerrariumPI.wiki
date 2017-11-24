@@ -1,8 +1,16 @@
 _**Document is in progress....**_
 
-With TerrariumPI it is possible to retrieve remote sensor data. This document describes the url format that is needed in order to get the remote data. For now only **JSON** data is supported.
+With TerrariumPI it is possible to retrieve remote sensor data. It will only able to process one value from the remote source. 
 
-**Warning: This data will be pulled every 30 seconds! So make sure that there are no API limits**
+This document describes the url format that is needed in order to get the remote data. For now only **JSON** data is supported. 
+
+## Warning
+**This data will be pulled every 30 seconds! So make sure that there are no API limits and that the remote device can handle it.**
+
+## URL Format:
+The remote data url is a full url to the JSON output appended with a dash '#' and the JSON traversal path
+
+`http(s)://remote.server.com:portnumber/path_to_json_output#json/traversal/path`
 
 ## JSON Data Example
 Remote source url: `https://terrarium.theyosh.nl/api/sensors/f745feb874df5673e157ef8c69e586b4`
