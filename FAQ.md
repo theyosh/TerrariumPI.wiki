@@ -57,4 +57,6 @@ After [installation](https://github.com/theyosh/TerrariumPI#installation) of Ter
 Where value 22 is one of: 11 for DHT11 sensor, 22 for DHT22 sensor and 2302 for AM2303 sensor. 
 And 24 is the value of the pin number in BCM mode https://pinout.xyz/
 
+In order to use it with TerrariumPI translate the BCM number to physical layout using https://pinout.xyz/. In the above case the BCM 24 port is physical number 18. Therefore use value 18 in the software.
+
 If the output is out of range, for example humidity is above 100%, this is an indication that the sensor is not working properly and can have a hardware failure. This has to be solved first before using it with TerrariumPI.
