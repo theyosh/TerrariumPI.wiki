@@ -1,8 +1,8 @@
-TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net/). In order to add or update a translation use the following steps.
+TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net/). Make sure the translations are done at the **master** branch. In order to add or update a translation use the following steps.
 
 ## Creating new translation
 
-1. Create your own [fork](https://help.github.com/articles/fork-a-repo/)
+1. Create your own [fork(1)](https://help.github.com/articles/fork-a-repo/) or [fork(2)](https://reflectoring.io/github-fork-and-pull/)
 2. Open the source language file from: `locales/terrariumpi.pot` with PO Editor and select your language
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/StartTranslating.png?raw=true)
 3. Add or update your translations
@@ -13,7 +13,7 @@ TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net
 
 ## Updating translation
 
-1. Update your fork with master branche
+1. Update your fork with the remote TerrariumPI **master** branch [update fork(1)](https://help.github.com/articles/fork-a-repo/) or [update fork(2)](https://reflectoring.io/github-fork-and-pull/)
 2. Open the existing translation file at location: `locales/[language]_[LOCALE]/LC_MESSAGES/terrariumpi.po`
 3. In PO Edit go to menu `Catalog` -> `Update from POT file` and select the POT file at location: `locales/terrariumpi.pot`
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/UpdateTranslation.png?raw=true)
@@ -24,4 +24,4 @@ TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/TranslatingExport.png?raw=true)
 6. [Restart TerrariumPI](https://github.com/theyosh/TerrariumPI/wiki/FAQ#how-to-restart-terrariumpi) and check if the new language is available at the System Settings page
 
-When happy, sent a [pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) back and I can add the new translation.
+When happy, sent a [pull request](https://help.github.com/articles/creating-a-pull-request-from-a-fork/) from your **master** branch to the TerrariumPI **master** branch, and I can add the new translation.
