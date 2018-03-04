@@ -1,5 +1,7 @@
 TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net/). Make sure the translations are done at the **master** branch. In order to add or update a translation use the following steps.
 
+To be notified for new translations subscribe to issue: [Translation updates](https://github.com/theyosh/TerrariumPI/issues/115)
+
 ## Creating new translation
 
 1. Create your own [fork(1)](https://help.github.com/articles/fork-a-repo/) or [fork(2)](https://reflectoring.io/github-fork-and-pull/)
