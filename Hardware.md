@@ -103,3 +103,21 @@ Switch
 ## Remote
 
 ### EG-PM2
+
+# Display
+
+## LCD
+
+### LCD 16x2
+### LCD 20x4
+
+## Oled
+
+### 128x64
+
+# LED
+
+## Notification
+
+## PiStop Traffic Light Add-on
+https://shop.4tronix.co.uk/products/4-pack-pi-stop-educational-pistop-traffic-light-add-on-for-raspberry-pi
