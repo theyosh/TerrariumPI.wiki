@@ -119,5 +119,5 @@ Switch
 
 ## Notification
 
-## PiStop Traffic Light Add-on
+### PiStop Traffic Light Add-on
 https://shop.4tronix.co.uk/products/4-pack-pi-stop-educational-pistop-traffic-light-add-on-for-raspberry-pi
