@@ -1,4 +1,7 @@
-Here is a list of hard sensors that are supported
+Here is a list of hardware that are supported
+
+
+# Sensors
 
 ## Temperature DS1820 (1-wire)
 Use the standard Rpi 1wire bus system to connect multiple DS1820 temperature sensors syst. The sensors will automatically detected and add to the system
