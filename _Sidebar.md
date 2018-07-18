@@ -1,1 +1,1 @@
-Running live at https://terrariumpi.theyosh.nl [![Live view](https://terrarium.theyosh.nl/webcam/799bd9d9c5fbfb43fbe82ec550b4b943_tile_0_0_0.jpg?_1531904891100)](https://terrariumpi.theyosh.nl)
+Running live at https://terrariumpi.theyosh.nl [![Live view](https://terrarium.theyosh.nl/webcam/799bd9d9c5fbfb43fbe82ec550b4b943_tile_0_0_0.jpg)](https://terrariumpi.theyosh.nl)
