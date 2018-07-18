@@ -17,7 +17,7 @@ example output i2cdetect -y 1:
 `30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
 
 ## Analog sensors
-It is possible to add analog sensors to TerrariumPI. But as TerrariumPI is only has a digital GPIO ports, an extra add on is needed to add analog ports. For now the (RaspIO Analog Zero)[https://rasp.io/analogzero/] is known to work. But any MCP3008 based board should work.
+It is possible to add analog sensors to TerrariumPI. But as TerrariumPI is only has a digital GPIO ports, an extra add on is needed to add analog ports. For now the [RaspIO Analog Zero](https://rasp.io/analogzero/) is known to work. But any MCP3008 based board should work.
 
 # Sensors
 Here you will see all the sensors that can be read out by TerrariumPI
@@ -41,7 +41,7 @@ DHTXX and AM2302 are supported through GPIO. Make sure you have the sensor conne
 
 **setting value:** `[GPIO_address]`
 
-**Debugging:** Go to the folder `Adafruit_Python_DHT/examples` in the pi home direcory. There run the `AdafruitDHT.py`. It will give the needed options to test your sensor.
+**Debugging:** Go to the folder `Adafruit_Python_DHT/examples` in the pi home directory. There run the `AdafruitDHT.py`. It will give the needed options to test your sensor. More information [here](https://github.com/theyosh/TerrariumPI/wiki/FAQ#how-to-test-a-dht11-dht22-or-am2303-sensor)
 
 ### DS1820
 Use the standard PI 1wire bus system to connect multiple DS1820 temperature sensors. The sensors will automatically detected and added to the system.  
@@ -75,7 +75,7 @@ See [temperature](#chirp)
 ### SHT2X
 
 ### YTXX
-Use GPIO nummer for reading out the state. This will be used to read out the digital state of the sensor. This is either on or off. Where on is enough moisture, and off to low moisture. You have to calibrate the sensor with the on board potentiometer.
+Use GPIO number for reading out the state. This will be used to read out the digital state of the sensor. This is either on or off. Where on is enough moisture, and off to low moisture. You have to calibrate the sensor with the on board potentiometer.
 
 **setting value:** `[GPIO_address],[GPIO_power_pin]` where GPIO_power_pin is optional to use for [power saving](#gpio-power-saving)
 
@@ -148,7 +148,7 @@ See [LCD 16x2](#lcd-16x2)
 # LED
 
 ## Notification
-It is possible to connect LED to three GPIO ports in order to display the status of TerrariumPI based on the logfile.
+It is possible to connect LED to three GPIO ports in order to display the status of TerrariumPI based on the log file.
 At normal operation a green LED will be on indicating all working fine. When a warning is triggered somewhere in the software an amber light will be turned on. This amber light will stay on for **15 minutes** so that you have some time to notice it. An error will turn on a red LED and that will stay on for **60 minutes**
 
 In order to use this LED notifications, create a new logging settings file based on the original and name it `logging.custom.cfg`
