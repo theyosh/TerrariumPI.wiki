@@ -1,4 +1,4 @@
-If you like to donate me for developing this software, you are free to do so. And is appreciated.
+If you like to donate me for developing this software, you are free to do so and is highly appreciated.
 
 You can donate through:
 
