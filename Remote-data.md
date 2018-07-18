@@ -24,7 +24,7 @@ Full remote source url: `https://terrarium.theyosh.nl/api/sensors/f745feb874df56
 
 The 'json traversal path' is needed to get the right value from the JSON data. In the example above the JSON data starts with 'sensors' which is an array. Therefore the second value is '0' so we get the first item of the array. And the latest is 'current' because that holds the current value that we want. In this case 28.8125
 
-## External JSON weater
+## External JSON weather
 
 Remote source url: https://samples.openweathermap.org/data/2.5/find?q=London&units=metric&appid=b6907d289e10d714a6e88b30761fae22
 
