@@ -34,6 +34,14 @@ If you want to use multiple Chirp devices, make sure you change the I2C address 
 
 **Debugging:** To debug or change the address of your Chirp, use this code: https://github.com/ageir/chirp-rpi
 
+### MiFlora
+The MiFlora can read out the temperature through bluetooth. Multiple MiFlora devices can be used.  
+The software will auto detect and add any nearby devices within about 3 - 5 meters of the Raspberry PI.
+
+**setting value:** `[Bluetooth_Address]`
+
+**Debugging:** ...
+
 ### AM2302
 ### DHT11
 ### DHT22
@@ -72,6 +80,9 @@ This sensor is currently only supported through OWFS 1-wire.
 ### Chirp
 See [temperature](#chirp)
 
+### MiFlora
+See [temperature](#miflora)
+
 ### SHT2X
 
 ### YTXX
@@ -96,6 +107,14 @@ pH sensors are mostly analog sensors and therefore TerrariumPI expects that ther
 
 ### Chirp
 See [temperature](#chirp)
+
+### MiFlora
+See [temperature](#miflora)
+
+## Fertility
+
+### MiFlora
+See [temperature](#miflora)
 
 # Power switches
 
