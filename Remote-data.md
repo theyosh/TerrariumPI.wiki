@@ -1,5 +1,3 @@
-_**Document is in progress....**_
-
 With TerrariumPI it is possible to retrieve remote sensor data. It will only able to process one value from the remote source. 
 
 This document describes the url format that is needed in order to get the remote data. For now only **JSON** data is supported. 
