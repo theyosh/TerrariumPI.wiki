@@ -10,12 +10,13 @@ In order to spare the device, you can use a second GPIO port for power managemen
 I2C sensors are supported. By running `i2cdetect -y X` you can see the I2C addresses of the devices. These values are used as input address in TerrariumPI. TerrariumPI uses by default 1 for bus number.  
 
 example output i2cdetect -y 1:  
-`     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f`  
-`00:          -- -- -- -- -- -- -- -- -- -- -- -- --`  
-`10: 10 -- -- -- -- -- -- -- 18 -- -- -- -- -- -- --`  
-`20: -- -- -- -- -- -- -- -- -- 29 -- 2b -- -- -- --`  
-`30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --`
-
+```
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          -- -- -- -- -- -- -- -- -- -- -- -- --
+10: 10 -- -- -- -- -- -- -- 18 -- -- -- -- -- -- --
+20: -- -- -- -- -- -- -- -- -- 29 -- 2b -- -- -- --
+30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
+```
 ## Analog sensors
 It is possible to add analog sensors to TerrariumPI. But as TerrariumPI is only has a digital GPIO ports, an extra add on is needed to add analog ports. For now the [RaspIO Analog Zero](https://rasp.io/analogzero/) is known to work. But any MCP3008 based board should work.
 
