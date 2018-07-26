@@ -17,7 +17,11 @@ Valid _sensortype_ values are:
 - temperature
 - humidity
 - distance
+- moisture
+- conductivity
 - ph
+- light
+- fertility
 
 ## GET /api/sensors/[sensortype]/average
 This will give the average of the sensor list filtered by sensor type
@@ -80,9 +84,11 @@ This will give the complete environment data of all enabled parts
 This will give the output of a single part of the environment system
 Valid _environmentpart_ values are:
 - light
-- sprayer
-- heater
-- cooler
+- temperature
+- humidity
+- moisture
+- ph
+- conductivity
 - watertank
 
 ## GET /api/uptime
