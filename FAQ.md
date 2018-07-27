@@ -30,6 +30,21 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 4. Use 'Ctrl+a' and then a single 'd' to close the screen session and logout of your Pi
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
+## SMTP and/or SSL errors during startup.
+If you see the following errors during startup of the software **after** a reboot, that is somewhat normal. The OS random number generator is not yet ready in order to create secure connections. This will become normal working again after 30 seconds till 1 minute. Just leave the software running and it will become steady.
+```
+HTTPSConnectionPool(host='www.yr.no', port=443): Max retries exceeded with url: /place/Netherlands/Provence/City/forecast_hour_by_hour.xml (Caused by SSLError(SSLError("bad handshake: Error([('', 'osrandom_rand_bytes', 'getrandom() initialization failed.')],)",),))
+
+SMTP AUTH extension not supported by server.
+2018-07-26 22:59:54,260 - ERROR - terrariumNotificatio - Mailserver login credentials are invalid. Cannot sent mail!
+
+Connection unexpectedly closed: [Errno 104] Connection reset by peer
+HTTPSConnectionPool(host='api.pushover.net', port=443): Max retries exceeded with url: /1/users/validate.json?token=[TELEGRAM_BOT_TOKEN] (Caused by SSLError(SSLError("bad handshake: Error([('', 'osrandom_rand_bytes', 'getrandom() initialization failed.')],)",),))
+2018-07-27 11:16:57,780 - ERROR  - terrariumNotificatio - TelegramBot has issues: Did not receive valid JSON data
+```
+
+
+
 ## Increase logging
 TerrariumPI log all actions in a log file at `log/terrariumpi.log`. By default it logs INFO, WARNING and ERROR messages. In order to get debug messages change the file: `logging.conf` and change  
 
