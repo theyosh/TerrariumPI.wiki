@@ -3,8 +3,6 @@ Here is a list of hardware that are supported by TerrariumPI
 # GPIO Pin setup
 All hardware is connected using PHySICAL pin numbering. Which is from 1-40. The software will translate it to BCM if needed. https://pinout.xyz/
 
-![Raspberry Pi pinout](https://pinout.xyz/resources/raspberry-pi-pinout.png)
-
 ## GPIO Power saving
 In order to spare the device, you can use a second GPIO port for power management. In that case use the following value as address: [GPIO_ReadoutPin],[GPIO_Powerpin]. In this way, the second pin number is used for powering up and down the sensor. This will reduce the amount of power usage, and some sensors will benefit from this, especially moisture sensors.
 
