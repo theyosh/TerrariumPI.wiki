@@ -3,6 +3,8 @@ Here is a list of hardware that are supported by TerrariumPI
 # GPIO Pin setup
 All hardware is connected using PHySICAL pin numbering. Which is from 1-40. The software will translate it to BCM if needed. https://pinout.xyz/
 
+![Raspberry Pi pinout](https://pinout.xyz/resources/raspberry-pi-pinout.png)
+
 ## GPIO Power saving
 In order to spare the device, you can use a second GPIO port for power management. In that case use the following value as address: [GPIO_ReadoutPin],[GPIO_Powerpin]. In this way, the second pin number is used for powering up and down the sensor. This will reduce the amount of power usage, and some sensors will benefit from this, especially moisture sensors.
 
@@ -19,6 +21,9 @@ example output i2cdetect -y 1:
 ```
 ## Analog sensors
 It is possible to add analog sensors to TerrariumPI. But as TerrariumPI is only has a digital GPIO ports, an extra add on is needed to add analog ports. For now the [RaspIO Analog Zero](https://rasp.io/analogzero/) is known to work. But any MCP3008 based board should work.
+
+## OWFS
+All sensors connected to an OWFS system will be recognized and added to the system. Some sensors can either be used by OWFS or for example 1Wire (DS1820).
 
 # Sensors
 Here you will see all the sensors that can be read out by TerrariumPI
@@ -48,7 +53,7 @@ The software will auto detect and add any nearby devices within about 3 - 5 mete
 ### DHT22
 DHTXX and AM2302 are supported through GPIO. Make sure you have the sensor connected correctly and using the right resistor. These sensors are a bit sensitive and can break easily.
 
-**setting value:** `[GPIO_address]`
+**setting value:** `[GPIO_pin]`
 
 **Debugging:** Go to the folder `Adafruit_Python_DHT/examples` in the pi home directory. There run the `AdafruitDHT.py`. It will give the needed options to test your sensor. More information [here](https://github.com/theyosh/TerrariumPI/wiki/FAQ#how-to-test-a-dht11-dht22-or-am2303-sensor)
 
@@ -56,11 +61,17 @@ DHTXX and AM2302 are supported through GPIO. Make sure you have the sensor conne
 Use the standard PI 1wire bus system to connect multiple DS1820 temperature sensors. The sensors will automatically detected and added to the system.  
 ex: http://www.reuk.co.uk/wordpress/raspberry-pi/connect-multiple-temperature-sensors-with-raspberry-pi/
 
-**setting value:** None, will be automatic detected
+**setting value:** None, will be automatic detected through 1wire bus or OWFS
 
 **Debugging:** list the 1 wire system folder `ls -l /sys/devices/w1_bus_master1/` and look for folder(s) starting with a number
 
 ### SHT2X
+This is a temperature and humidity sensor in one device. This device has no option to change the I2C address so only one sensor is supported at the moment.
+
+**setting value:** `[I2C_address],[I2C_bus]` where I2C_bus is optional
+
+**Debugging:** ...
+
 
 ## Humidity
 
@@ -70,11 +81,10 @@ ex: http://www.reuk.co.uk/wordpress/raspberry-pi/connect-multiple-temperature-se
 See [temperature](#dht22)
 
 ### HIH400
-This sensor is currently only supported through OWFS 1-wire.
+This sensor is currently only supported through OWFS.
 
-**setting value:** None, will be automatic detected
-
-**Debugging:** ...
+### SHT2X
+See [temperature](#sht2X)
 
 ## Moisture 
 
@@ -84,12 +94,10 @@ See [temperature](#chirp)
 ### MiFlora
 See [temperature](#miflora)
 
-### SHT2X
-
 ### YTXX
 Use GPIO number for reading out the state. This will be used to read out the digital state of the sensor. This is either on or off. Where on is enough moisture, and off to low moisture. You have to calibrate the sensor with the on board potentiometer.
 
-**setting value:** `[GPIO_address],[GPIO_power_pin]` where GPIO_power_pin is optional to use for [power saving](#gpio-power-saving)
+**setting value:** `[GPIO_pin],[GPIO_power_pin]` where GPIO_power_pin is optional to use for [power saving](#gpio-power-saving)
 
 **Debugging:** ...
 
@@ -98,6 +106,11 @@ Use GPIO number for reading out the state. This will be used to read out the dig
 ## Distance
 
 ### HC-SR04
+This is a distance sensors based on ultra sound waves. It uses two GPIO pins. One pin is for sending the ultra sound and the second one is used to measure the return sound. The time it takes is used for distance calculation.
+
+**setting value:** `[GPIO_TRIG_pin],[GPIO_ECHO_pin]` both pin values are required
+
+**Debugging:** ...
 
 ## pH
 pH sensors are mostly analog sensors and therefore TerrariumPI expects that there is a [analog add-on](#analog-sensors) being used.
@@ -118,11 +131,17 @@ See [temperature](#miflora)
 See [temperature](#miflora)
 
 # Power switches
+Here you will see all the power switches that can be used by TerrariumPI
 
 ## GPIO
 
 ### Nextevo
-Dimmer
+This is a 220-250 Volts dimmer that can be used to control lights and heaters directly. It needs to be connected to a PWM enabled pin on the Raspberry pi. Currently those are: 12 and 32.
+https://www.tindie.com/products/nEXT_EVO1/universal-ac-mains-dimmer-mpdmv41/
+
+**setting value:** `[GPIO_pin]` where the pin is PWM enabled
+
+**Debugging:** ...
 
 ### VMA400
 Switch
