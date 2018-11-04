@@ -64,6 +64,7 @@ ex: http://www.reuk.co.uk/wordpress/raspberry-pi/connect-multiple-temperature-se
 **Debugging:** list the 1 wire system folder `ls -l /sys/devices/w1_bus_master1/` and look for folder(s) starting with a number
 
 ### SHT2X
+### SHT3X
 This is a temperature and humidity sensor in one device. This device has no option to change the I2C address so only one sensor is supported at the moment.
 
 **setting value:** `[I2C_address],[I2C_bus]` where I2C_bus is optional
@@ -82,6 +83,7 @@ See [temperature](#dht22)
 This sensor is currently only supported through OWFS.
 
 ### SHT2X
+
 See [temperature](#sht2X)
 
 ## Moisture 
@@ -154,6 +156,8 @@ Switch
 
 ### EG-PM2
 
+### EG-PiMote
+
 # Display
 The software supports different types of external displays. For now the LCD and OLED types are supported. For more detail on supported hardware see either the LCD or OLED display information.
 
@@ -174,6 +178,14 @@ The software supports LCD displays based on I2C communication.
  - `Resolution`
 
 **Debugging:** ...
+
+### LCD 16x2 Serial
+**setting value:** 
+ - `[/dev/USBDEVICE],[serial_speed]`
+ - `Resolution`
+
+**Debugging:** ...
+
 ### LCD 20x4
 See [LCD 16x2](#lcd-16x2)
 ## Oled
