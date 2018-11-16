@@ -30,6 +30,16 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 4. Use 'Ctrl+a' and then a single 'd' to close the screen session and logout of your Pi
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
+## Use and enable NGINX server on port 80
+In order to run the webinterface on port 80 in stead of 8090, you can install nginx and use the vhost configuration in the contrib folder. Execute the following commands:
+1. `sudo apt install -y nginx`
+2. `cd /etc/nginx/sites-enabled`
+3. `sudo rm default`
+4. `sudo ln -s /home/pi/TerrariumPI/contrib/nginx.conf terrariumpi`
+5. `sudo service nginx reload` 
+
+This should make the web interface be accessible on http://[terrariumpi_IP]. Either use port forwarding on your router, or register your pi at [dataplicity](https://dataplicity.com) and use their [wormhole](https://docs.dataplicity.com/docs/host-a-website-from-your-pi) feature.
+
 ## SMTP and/or SSL errors during startup.
 If you see the following errors during startup of the software **after** a reboot, that is somewhat normal. The OS random number generator is not yet ready in order to create secure connections. This will become normal working again after 30 seconds till 1 minute. Just leave the software running and it will become steady.
 ```
@@ -42,8 +52,6 @@ Connection unexpectedly closed: [Errno 104] Connection reset by peer
 HTTPSConnectionPool(host='api.pushover.net', port=443): Max retries exceeded with url: /1/users/validate.json?token=[TOKEN] (Caused by SSLError(SSLError("bad handshake: Error([('', 'osrandom_rand_bytes', 'getrandom() initialization failed.')],)",),))
 2018-07-27 11:16:57,780 - ERROR  - terrariumNotificatio - TelegramBot has issues: Did not receive valid JSON data
 ```
-
-
 
 ## Increase logging
 TerrariumPI log all actions in a log file at `log/terrariumpi.log`. By default it logs INFO, WARNING and ERROR messages. In order to get debug messages change the file: `logging.conf` and change  
