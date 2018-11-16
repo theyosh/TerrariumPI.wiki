@@ -23,6 +23,9 @@ It is possible to add analog sensors to TerrariumPI. But as TerrariumPI is only 
 ## OWFS
 All sensors connected to an OWFS system will be recognized and added to the system. Some sensors can either be used by OWFS or for example 1Wire (DS1820).
 
+# Caching
+All sensor data is cached for at least 30 seconds. And when sensors have multiple options like temperature and humidity, both values will be read out in one run and cached for 30 seconds. That way, the first request for temperature will take some time. The second request for the humidity value will then be read out the cache and will speed up the process. Especially MiFlora sensors, that have four sensor types, will benefit a lot of this caching system.
+
 # Sensors
 Here you will see all the sensors that can be read out by TerrariumPI
 
