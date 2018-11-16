@@ -38,7 +38,7 @@ In order to run the webinterface on port 80 in stead of 8090, you can install ng
 4. `sudo ln -s /home/pi/TerrariumPI/contrib/nginx.conf terrariumpi`
 5. `sudo service nginx reload` 
 
-This should make the web interface be accessible on http://[terrariumpi_IP]. Either use port forwarding on your router, or register your pi at [dataplicity](https://dataplicity.com) and use their [wormhole](https://docs.dataplicity.com/docs/host-a-website-from-your-pi) feature.
+This should make the web interface be accessible on http://[terrariumpi_IP]. Either use port forwarding on your router, or register your pi at [dataplicity](https://dataplicity.com) and use their [wormhole](https://docs.dataplicity.com/docs/host-a-website-from-your-pi) feature to make your Pi accessible on the internet.
 
 ## SMTP and/or SSL errors during startup.
 If you see the following errors during startup of the software **after** a reboot, that is somewhat normal. The OS random number generator is not yet ready in order to create secure connections. This will become normal working again after 30 seconds till 1 minute. Just leave the software running and it will become steady.
