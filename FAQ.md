@@ -30,6 +30,15 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 4. Use 'Ctrl+a' and then a single 'd' to close the screen session and logout of your Pi
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
+## How to use Python 3.5+
+In order to run the software on Python 3.5 or higher, the installer has to be run with an extra parameter. This is needed in order to install all the needed Pytho 3.5+ modules. After that, the start up command in the file `/etc/rc.local` needs to be adjusted. By default the installer is using Python 2.7. During the installation the used Python version is in the left upper corner.
+
+1. `cd /home/pi/TerrariumPI`
+2. `sudo ./install.sh 3`
+3. `sudo ./start.sh 3`
+
+And change the command in `/etc/rc.local` from `/home/pi/TerrariumPI/start.sh` to `/home/pi/TerrariumPI/start.sh 3`
+
 ## Use and enable NGINX server on port 80
 In order to run the webinterface on port 80 in stead of 8090, you can install nginx and use the vhost configuration in the contrib folder. Execute the following commands:
 1. `sudo apt install -y nginx`
