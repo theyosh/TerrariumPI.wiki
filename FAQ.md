@@ -37,7 +37,10 @@ In order to run the software on Python 3.5 or higher, the installer has to be ru
 2. `sudo ./install.sh 3`
 3. `sudo ./start.sh 3`
 
-And change the command in `/etc/rc.local` from `/home/pi/TerrariumPI/start.sh` to `/home/pi/TerrariumPI/start.sh 3`
+And change the command in `/etc/rc.local` from  
+`/home/pi/TerrariumPI/start.sh`  
+to  
+`/home/pi/TerrariumPI/start.sh 3`
 
 ## Use and enable NGINX server on port 80
 In order to run the webinterface on port 80 in stead of 8090, you can install nginx and use the vhost configuration in the contrib folder. Execute the following commands:
