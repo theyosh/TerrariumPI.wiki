@@ -56,7 +56,7 @@ DHTXX and AM2302 are supported through GPIO. Make sure you have the sensor conne
 
 **setting value:** `[GPIO_pin]`
 
-**Debugging:** Go to the folder `Adafruit_Python_DHT/examples` in the pi home directory. There run the `AdafruitDHT.py`. It will give the needed options to test your sensor. More information [here](https://github.com/theyosh/TerrariumPI/wiki/FAQ#how-to-test-a-dht11-dht22-or-am2303-sensor)
+**Debugging:** ...
 
 ### DS1820
 Use the standard PI 1wire bus system to connect multiple DS1820 temperature sensors. The sensors will automatically detected and added to the system.  
