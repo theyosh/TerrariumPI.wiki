@@ -152,12 +152,20 @@ Switch
 ## USB
 
 ### EG-PM2
+This is a USB enabled power switch that can operate 4 power outlets. Currently there is only support for one USB power device with 4 outlets.
+
+**setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
 
 ### Denkovi
 
 ## Remote
 
 ### EG-PM2
+This is a network enabled power switch that can operate 4 power outlets. Make sure you are able to control this power device with your browser before adding it to the software.
+
+**setting value:** `http://[PASSWORD]@[EG-PM2_IP]#[SOCKET_NR]` where [PASSWORD] is optional and [SOCKET_NR] is from 1 to 4
+
+**Debugging:** Check manually with your browser
 
 ### EG-PiMote
 
