@@ -1,7 +1,7 @@
 Here is a list of hardware that are supported by TerrariumPI
 
 # GPIO Pin setup
-All hardware is connected using PHySICAL pin numbering. Which is from 1-40. The software will translate it to BCM if needed. https://pinout.xyz/
+All hardware is connected using **physical** pin numbering. Which is from 1-40. The software will translate it to BCM if. https://pinout.xyz/
 
 ## GPIO Power saving
 In order to spare the device, you can use a second GPIO port for power management. In that case use the following value as address: [GPIO_ReadoutPin],[GPIO_Powerpin]. In this way, the second pin number is used for powering up and down the sensor. This will reduce the amount of power usage, and some sensors will benefit from this, especially moisture sensors.
@@ -23,6 +23,13 @@ It is possible to add analog sensors to TerrariumPI. But as TerrariumPI is only 
 ## OWFS
 All sensors connected to an OWFS system will be recognized and added to the system. Some sensors can either be used by OWFS or for example 1Wire (DS1820).
 
+Make sure the owserver process is running. If there the server is not running, try inspecting the [I2C bus](#i2c-bus):
+
+```
+ps fax | grep owserver
+  839 ?        Ssl    0:04 /usr/bin/owserver -c /etc/owfs.conf --pid-file /var/run/owfs/owserver.pid
+```
+
 # Caching
 All sensor data is cached for at least 30 seconds. And when sensors have multiple options like temperature and humidity, both values will be read out in one run and cached for 30 seconds. That way, the first request for temperature will take some time. The second request for the humidity value will then be read out the cache and will speed up the process. Especially MiFlora sensors, that have four sensor types, will benefit a lot of this caching system.
 
@@ -30,7 +37,7 @@ All sensor data is cached for at least 30 seconds. And when sensors have multipl
 Here you will see all the sensors that can be read out by TerrariumPI
 
 ## Temperature
-Temperature sensors can be read out in degrees Celsius or Fahrenheit
+Temperature sensors will be read out in degrees Celsius. The software will convert to Fahrenheit or Kelvin if needed.
 
 ### Chirp
 The Chirp sensor can read out temperature through I2C bus. It can be used on both I2C buses if needed.  
