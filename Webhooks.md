@@ -2,6 +2,8 @@ It is possible to enable 'simple' webhooks. At the notification settings you can
 
 The webhook url can contain variables like `%name%` and `%state%` to translate to a special webhook url. 
 
+Use the [API urls](https://github.com/theyosh/TerrariumPI/wiki/API) to see what variables you can use.
+
 The data is posted as JSON. And can be read out like this in PHP:
 
 ```
