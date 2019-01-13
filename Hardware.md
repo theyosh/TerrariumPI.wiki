@@ -188,24 +188,31 @@ Further it is possible to select different notification messages through the not
 The software is capable of scrolling the text both horizontal (when longer then amount of chars) and/or vertical (when more messages then lines). It can detect by display type how much it can show. Make sure you select the right resolution!
 
 ## LCD
-The software supports LCD displays based on I2C communication.
+The software supports LCD displays based on I2C communication. More information about connecting to a Pi: https://www.raspberrypi-spy.co.uk/2015/05/using-an-i2c-enabled-lcd-screen-with-the-raspberry-pi/
 
 ### LCD 16x2
 **setting value:** 
+ - `Hardware` holds the used LCD display chip
  - `[I2C_address],[I2C_bus]` where I2C_bus is optional
- - `Resolution`
+ 
 
 **Debugging:** ...
 
 ### LCD 16x2 Serial
+The software supports LCD displays based on serial communication. More information about connecting to a Pi: https://www.instructables.com/id/Raspberry-Pi-Arduino-LCD-Screen/
+
 **setting value:** 
+ - `Hardware` holds the used LCD display chip
  - `[/dev/USBDEVICE],[serial_speed]`
- - `Resolution`
 
 **Debugging:** ...
 
 ### LCD 20x4
 See [LCD 16x2](#lcd-16x2)
+
+### LCD 20x4 Serial
+See [LCD 16x2 Serial](#lcd-16x2-serial)
+
 ## Oled
 The software supports OLED displays based on I2C communication.
 
