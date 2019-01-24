@@ -128,12 +128,27 @@ pH sensors are mostly analog sensors and therefore TerrariumPI expects that ther
 ### SKU SEN0161
 
 ## Light
+Light can be measured in different ways with different meanings and values. We can measure the lux value which tells us how much light there is. And then there is also UVA and UVB which is needed for all reptiles and plants to live. TerrariumPI supports both types of light sensors but are not yet used in the environment system.
 
-### Chirp
+### Lux
+#### Chirp
 See [temperature](#chirp)
 
-### MiFlora
+#### MiFlora
 See [temperature](#miflora)
+
+### UVA
+#### VEML6075
+This sensor is very small and should be ordered on a board that has an I2C connection. Then you can connect it to the [I2C bus](#i2c-bus) and enter the bus address to use the sensor.
+ 
+**setting value:** `[I2C_address],[I2C_bus]` where I2C_bus is optional
+
+**Debugging:** ...
+
+**Example hardware:** https://www.aliexpress.com/item/VEML6040-Breakout-Vishay-RGBW-Sensor-Module/32797545230.html
+
+### UVB
+See [UVA](#velm6075)
 
 ## Fertility
 
