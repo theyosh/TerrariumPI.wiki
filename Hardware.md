@@ -145,7 +145,7 @@ This sensor is very small and should be ordered on a board that has an I2C conne
 
 **Debugging:** ...
 
-**Example hardware:** https://www.aliexpress.com/item/VEML6040-Breakout-Vishay-RGBW-Sensor-Module/32797545230.html
+**Example hardware:** https://www.aliexpress.com/item/VEML6040-Breakout-Vishay-RGBW-Sensor-Module/32797545230.html or https://www.adafruit.com/product/3964
 
 ### UVB
 See [UVA](#velm6075)
