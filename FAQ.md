@@ -73,6 +73,24 @@ So edit the file `settings.cfg` and look for your sensor that needs to be exclud
 
 Then the final step is to restart TerrariumPI and the sensor will be excluded from the average calculation. This can be checked by looking at the sensor graph. A small blue badge will indicate that it is in exclude average mode.
 
+Example:
+```
+[sensordcd784579ab801750421dd3634d69fd5]
+address = 28-0315b2966fff
+alarm = True
+alarm_max = 0.0
+alarm_min = 0.0
+error = False
+exclude_avg = True
+hardwaretype = w1
+id = dcd784579ab801750421dd3634d69fd5
+limit_max = 100.0
+limit_min = 0.0
+max_diff = 25.0
+name = Temp2
+type = temperature
+```
+
 ## Increase logging
 TerrariumPI log all actions in a log file at `log/terrariumpi.log`. By default it logs INFO, WARNING and ERROR messages. In order to get debug messages change the file: `logging.conf` and change  
 
