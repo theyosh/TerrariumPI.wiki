@@ -81,7 +81,6 @@ alarm = True
 alarm_max = 0.0
 alarm_min = 0.0
 error = False
-exclude_avg = True
 hardwaretype = w1
 id = dcd784579ab801750421dd3634d69fd5
 limit_max = 100.0
@@ -89,6 +88,7 @@ limit_min = 0.0
 max_diff = 25.0
 name = Temp2
 type = temperature
+exclude_avg = True
 ```
 
 ## Increase logging
