@@ -66,6 +66,13 @@ HTTPSConnectionPool(host='api.pushover.net', port=443): Max retries exceeded wit
 2018-07-27 11:16:57,780 - ERROR  - terrariumNotificatio - TelegramBot has issues: Did not receive valid JSON data
 ```
 
+## How to exclude a sensor from average calculation
+If you want to exclude a sensor from the average calculation for X reason, this can be done by manual editing the configuration in the `settings.cfg` file.
+
+So edit the file `settings.cfg` and look for your sensor that needs to be excluded. Every sensor configuration starts with `[sensor_SOME_ID]` line. Below that line you can than add a new line with: `exclude_avg = True` and save the settings file.
+
+Then the final step is to restart TerrariumPI and the sensor will be excluded from the average calculation. This can be checked by looking at the sensor graph. A small blue badge will indicate that it is in exclude average mode.
+
 ## Increase logging
 TerrariumPI log all actions in a log file at `log/terrariumpi.log`. By default it logs INFO, WARNING and ERROR messages. In order to get debug messages change the file: `logging.conf` and change  
 
