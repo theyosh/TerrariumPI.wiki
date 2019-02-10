@@ -107,7 +107,10 @@ In order to enable debug messages add the `fileHandlerDebug` handler to the `han
 ### Syslog (local and remote)
 In order to enable (remote) syslog logging add the `syslogHandler` handler to the `handlers` in section `[logger_root]`. Then you have to configure to use either the local syslog server or a remote syslog server. By default it uses the local syslog. To use remote change:
 
-`'/dev/log'` to `('hostip',portnr)` (take care with quotes)
+`'/dev/log'` to `('hostip',portnr)`
+
+Local: `args=('/dev/log','local6')`  
+Remote: `args=(('192.168.1.1',514),'local6')`
 
 Next you need to tell Syslog which facility it is using. The default is `LOCAL6`. To enable this, create a file in the folder `/etc/rsyslog.d` for example:
 
