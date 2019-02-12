@@ -92,6 +92,29 @@ type = temperature
 exclude_avg = True
 ```
 
+## How to exclude a power switch
+Some power switches can be found by scanning. And that could cause power switches added to TerrariumPI that are not part of the terrarium system. There is an option to exclude a power switch. The only rule is, that the unwanted switch is first **ADDED** to the software by saving the power switch settings once.
+
+Then edit the `settings.cfg` file manually and add the following line to the unwanted power switch configuration: `exclude = True`. Then you have to restart once and the power switch will be excluded in TerrariumPI.
+
+Example:
+```
+[switch52bf5188168c87f6a2389c35a7a189b7]
+address = 192.168.5.55
+hardwaretype = wemo
+id = 52bf5188168c87f6a2389c35a7a189b7
+name = wemotest
+power_wattage = 33.0
+timer_enabled = False
+timer_off_duration = 0
+timer_on_duration = 0
+timer_start = 00:00
+timer_stop = 00:00
+water_flow = 0.1
+exclude = True
+```
+
+
 ## Change logging
 By default all logging is done in the folder `log` where the actual log files are written to a temporary memory share. This is done to reduce the write wear on the SD card. A downside is that when the Pi reboots, all log info of that day is gone. During the night, the log file will be archived and that is stored on the SD card. So archived log files will survive reboots.
 
