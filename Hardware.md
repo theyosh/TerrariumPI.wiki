@@ -191,6 +191,13 @@ This is a network enabled power switch that can operate 4 power outlets. Make su
 
 ### EG-PiMote
 
+### Meross MSS425E Power Switches
+These switch will be automatic loaded after entering the Meross cloud login details on the system setting page. After saving the settings, the software needs to be restarted. After restarting, 4 new power switches should be added and can be used.
+
+**Warning:** The Meross cloud login details will be stored in **plain** text!
+
+**Device(s):** https://www.meross.com/product/16/article/
+
 # Display
 The software supports different types of external displays. For now the LCD and OLED types are supported. For more detail on supported hardware see either the LCD or OLED display information.
 
