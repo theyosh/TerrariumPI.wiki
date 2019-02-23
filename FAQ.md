@@ -65,6 +65,34 @@ Connection unexpectedly closed: [Errno 104] Connection reset by peer
 HTTPSConnectionPool(host='api.pushover.net', port=443): Max retries exceeded with url: /1/users/validate.json?token=[TOKEN] (Caused by SSLError(SSLError("bad handshake: Error([('', 'osrandom_rand_bytes', 'getrandom() initialization failed.')],)",),))
 2018-07-27 11:16:57,780 - ERROR  - terrariumNotificatio - TelegramBot has issues: Did not receive valid JSON data
 ```
+## How to create a sensor page overview
+It is possible to add an overview page for all sensors in with gauges. As this is a manual setting, there is some manual work needed to get it activated.
+
+So edit the file `settings.cfg` and look at the `terrariumpi` section and look for the variable `sensor_gauge_overview`. If that variable is not there, just add it with the value `true`. If the variable is already there, change the value to `true`. Then restart TerrariumPI and reload your browser. Make sure you have cleared your browser cache. Open the sensors menu and there will be a new menu option named 'All'.
+
+Example:
+
+```
+[terrariumpi]
+host = ::
+port = 8090
+version = 3.9.3
+title = TerrariumPI %(version)s
+power_usage = 5
+owfs_port = 4304
+admin = admin
+password = password
+language = en_US
+temperature_indicator = C
+distance_indicator = cm
+power_price = 0
+water_price = 0
+soundcard = bcm2835 ALSA
+always_authenticate = false
+windspeed_indicator = kmh
+volume_indicator = L
+sensor_gauge_overview = true
+```
 
 ## How to exclude a sensor from average calculation
 If you want to exclude a sensor from the average calculation for X reason, this can be done by manual editing the configuration in the `settings.cfg` file.
