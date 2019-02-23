@@ -9,6 +9,8 @@ In order to spare the device, you can use a second GPIO port for power managemen
 ## I2C bus
 I2C sensors are supported. By running `i2cdetect -y X` you can see the I2C addresses of the devices. These values are used as input address in TerrariumPI. TerrariumPI uses by default 1 for bus number.  
 
+When you need to enter an I2C_address, just use the value from blow. Do **not** enter 0x in front of it.
+
 example output i2cdetect -y 1:  
 ```
      0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
