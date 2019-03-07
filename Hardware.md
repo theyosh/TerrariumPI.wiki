@@ -181,9 +181,9 @@ This is a USB enabled power switch that can operate 4 power outlets. Currently t
 **setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
 
 ### Denkovi
-Another USB enabled power switch that used is: https://denkovi.com/usb-relay-board-four-channels-for-home-automation-v2
+Another USB enabled power switch that used is: https://denkovi.com/usb-relay-board-four-channels-for-home-automation . Make sure you do not buy the V2 version. That one is **not** supported at the moment.
 
-**setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4 or 8
+**setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
 
 ## Remote
 
