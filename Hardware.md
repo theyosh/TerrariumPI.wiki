@@ -181,10 +181,13 @@ This is a USB enabled power switch that can operate 4 power outlets. Currently t
 **setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
 
 ### Denkovi
+Another USB enabled power switch that used is: https://denkovi.com/usb-relay-board-four-channels-for-home-automation-v2
+
+**setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4 or 8
 
 ## Remote
 
-### EG-PM2
+### EG-PM2-LAN
 This is a network enabled power switch that can operate 4 power outlets. Make sure you are able to control this power device with your browser before adding it to the software.
 
 **setting value:** `http://[PASSWORD]@[EG-PM2_IP]#[SOCKET_NR]` where [PASSWORD] is optional and [SOCKET_NR] is from 1 to 4
