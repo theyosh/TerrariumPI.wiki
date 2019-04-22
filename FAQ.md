@@ -30,6 +30,14 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 4. Use `Ctrl+a` and then a single `d` to close the screen session and logout of your Pi
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
+## Which files to backup
+If you are running the software for a while, it is handy to backup some files in case of SD card corruption or any other reason that you have to reinstall the software. So here is a list of files that should be saved at a regular basis:
+- settings.cfg
+- notifications.cfg
+- history.db
+- description.txt
+- logging.custom.cfg (optional)
+
 ## How to use Python 3.5+
 In order to run the software on Python 3.5 or higher, the installer has to be run with an extra parameter. This is needed in order to install all the needed Pytho 3.5+ modules.  
 After that, the start up command in the file `/etc/rc.local` needs to be adjusted. By default the installer is using Python 2.7. During the installation the used Python version is in the left upper corner.
