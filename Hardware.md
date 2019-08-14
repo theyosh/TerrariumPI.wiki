@@ -181,7 +181,7 @@ This is a USB enabled power switch that can operate 4 power outlets. Currently t
 **setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
 
 ### Denkovi
-Another USB enabled power switch that used is: https://denkovi.com/usb-relay-board-four-channels-for-home-automation . Make sure you do not buy the V2 version. That one is **not** supported at the moment.
+Another USB enabled power switch that used is: https://denkovi.com/usb-relay-board-four-channels-for-home-automation. For the old v1 versions, select hardware type **FDTI**. For the newer V2 versions, see [here](https://github.com/theyosh/TerrariumPI/blob/master/DenkoviRelayCommandLineTool/README.md)
 
 **setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
 
