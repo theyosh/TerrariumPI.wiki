@@ -36,7 +36,7 @@ ps fax | grep owserver
 All sensor data is cached for at least 30 seconds. And when sensors have multiple options like temperature and humidity, both values will be read out in one run and cached for 30 seconds. That way, the first request for temperature will take some time. The second request for the humidity value will then be read out the cache and will speed up the process. Especially MiFlora sensors, that have four sensor types, will benefit a lot of this caching system.
 
 # Sensors
-Here you will see all the sensors that can be read out by TerrariumPI
+Here you will see all the sensors that can be read out by TerrariumPI. There is also the possibility to have [remote sensor](https://github.com/theyosh/TerrariumPI/wiki/Remote-data), and script sensors ([example](https://github.com/theyosh/TerrariumPI/blob/master/contrib/sensors_diff.py)). Both can be of any type. Make sure the output is always a float value. And for temperature we expect the value in Celsius degrees.
 
 ## Temperature
 Temperature sensors will be read out in degrees Celsius. The software will convert to Fahrenheit or Kelvin if needed.
@@ -158,7 +158,7 @@ See [UVA](#velm6075)
 See [temperature](#miflora)
 
 # Power switches
-Here you will see all the power switches that can be used by TerrariumPI
+Here you will see all the power switches that can be used by TerrariumPI. It is also possible to use scripts to power other exotic hardware. See the contrib folder for an [example](https://github.com/theyosh/TerrariumPI/blob/master/contrib/external_switch.py)
 
 ## GPIO
 
