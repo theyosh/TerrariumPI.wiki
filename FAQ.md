@@ -1,20 +1,35 @@
 ## What is the default login
 The default login name is **admin** with password **password**. Make sure you change it after installation at the system setting page.
 
+## How to start TerrariumPI
+### Systemd
+1. Login with the user **pi**. 
+2. sudo service terriumpi start
+
+### Screen
+The software is running in a [screen session](https://linux.die.net/man/1/screen)
+1. Login with the user **pi**. 
+2. Go to the installation directory `cd ~/TerrariumPi`
+3. Start with `sudo ./start.sh`
+
 ## How to stop TerrariumPI
+### Systemd
+1. Login with the user **pi**. 
+2. sudo service terriumpi stop
+
+### Screen
 The software is running in a [screen session](https://linux.die.net/man/1/screen)
 1. Login with the user **pi**. 
 2. Run the command `screen -r`. This will give a new terminal. 
 3. Press `Ctrl+c` twice within 10 seconds.
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
-## How to start TerrariumPI
-The software is running in a [screen session](https://linux.die.net/man/1/screen)
-1. Login with the user **pi**. 
-2. Go to the installation directory `cd ~/TerrariumPi`
-3. Start with `sudo ./start.sh`
-
 ## How to restart TerrariumPI
+### Systemd
+1. Login with the user **pi**. 
+2. sudo service terriumpi restart
+
+### Screen
 The software is running in a [screen session](https://linux.die.net/man/1/screen)
 1. Login with the user **pi**. 
 2. Run the command `screen -r`. This will give a new terminal. 
@@ -23,12 +38,26 @@ The software is running in a [screen session](https://linux.die.net/man/1/screen
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
 
 ## How to debug TerrariumPI
+### Systemd
+1. Login with the user **pi**. 
+2. sudo service terriumpi stop
+3. Go to the installation directory `cd ~/TerrariumPi`
+4. Start with `sudo ./start.sh`
+
+### Screen
 The software is running in a [screen session](https://linux.die.net/man/1/screen)
 1. Login with the user **pi**. 
 2. Run the command `screen -r`. This will give a new terminal. 
 3. Here there could be errors. Mail them or make an issue with the contents of the error.
 4. Use `Ctrl+a` and then a single `d` to close the screen session and logout of your Pi
 ![](https://github.com/theyosh/TerrariumPI/blob/master/screenshots/Restart_TerrariumPI.png?raw=true)
+
+## How to use systemd
+It is also possible to use Systemd for starting and stopping TerrariumPI. In order to use Systemd follow the steps below. This is for Python3 only.
+1. sudo ln -s /home/pi/TerrariumPI/contrib/terrariumpi.service /lib/systemd/system/terrariumpi.service
+2. sudo systemctl daemon-reload
+3. sudo systemctl enable terrariumpi
+4. Add a '#' for the line '/home/pi/TerrariumPI/start.sh' in /etc/rc.local (do not remove the line!)
 
 ## Which files to backup
 If you are running the software for a while, it is handy to backup some files in case of SD card corruption or any other reason that you have to reinstall the software. So here is a list of files that should be saved at a regular basis:
