@@ -1,3 +1,9 @@
+# New
+The new way of translating is done through the web browser. For this we use the wonderful software package [Weblate](https://weblate.org/). You can just login with your Github credentials.
+
+Start translating TerrariumPI! https://weblate.theyosh.nl/
+
+# Legacy
 TerrariumPI can be translated pretty easy using a [PO Editor](https://poedit.net/). Make sure the translations are done at the **master** branch. In order to add or update a translation use the following steps.
 
 To be notified for new translations subscribe to issue: [Translation updates](https://github.com/theyosh/TerrariumPI/issues/115)
