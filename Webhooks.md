@@ -6,47 +6,62 @@ Use the [API urls](https://github.com/theyosh/TerrariumPI/wiki/API) to see what 
 
 The data is posted as JSON. And can be read out like this in PHP:
 
-```
+```php
 <?php
 $raw_json_data = file_get_contents('php://input');
-$php_object = json_decode($raw_json_data);
+$php_object = json_decode($raw_json_data,true);
 ?>
 ```
 
 Then you will get a PHP object like this:
+```php
+Array
+(
+    [resolution_width] => 640
+    [motiondeltathreshold] => 25
+    [image] => webcam/00588aa675ad27e91e6e2af0263f0631/00588aa675ad27e91e6e2af0263f0631_raw.jpg
+    [max_zoom] => 2
+    [motionboxes] => 1
+    [id] => 00588aa675ad27e91e6e2af0263f0631
+    [archivelight] => on
+    [archive] => motion
+    [archivedoor] => ignore
+    [last_update] => Thu Jan 30 12:17:31 2020
+    [state] => online
+    [location] => http://yoshieaxis.theyosh.lan/jpg/1/image.jpg
+    [preview] => webcam/00588aa675ad27e91e6e2af0263f0631_tile_0_0_0.jpg
+    [archive_images] => 
+    [rotation] => 0
+    [now] => Thu Jan 30 12:17:31 2020
+    [motionminarea] => 500
+    [name] => Extern
+    [resolution_height] => 480
+    [motioncompareframe] => last
+    [is_live] => 0
+    [files] => Array
+    (
+        [0] => Array
+            (
+                [data] => [BASE64_DATA]
+                [name] => 00588aa675ad27e91e6e2af0263f0631_archive_1580383050.jpg
+            )
+
+    )
+)
 ```
-object(stdClass)#1 (15) {
-  ["water_flow"]=>
-  float(0.1)
-  ["timer_on_duration"]=>
-  int(0)
-  ["current_water_flow"]=>
-  float(0.1)
-  ["timer_off_duration"]=>
-  int(0)
-  ["hardwaretype"]=>
-  string(4) "wemo"
-  ["timer_start"]=>
-  string(5) "00:00"
-  ["timer_enabled"]=>
-  bool(false)
-  ["current_power_wattage"]=>
-  float(33)
-  ["state"]=>
-  int(100)
-  ["address"]=>
-  string(12) "192.168.5.55"
-  ["id"]=>
-  string(32) "52bf5188168c87f6a2389c35a7a189b7"
-  ["now"]=>
-  string(24) "Thu Dec  6 22:45:30 2018"
-  ["timer_stop"]=>
-  string(5) "00:00"
-  ["power_wattage"]=>
-  float(33)
-  ["name"]=>
-  string(8) "wemotest"
-}
+
+If there are files attached (webcam) then you will get an array of files. Depending on the amount that are send. The files will be available in the variable 'files'. The structure is:
+```php
+Array
+(
+    [0] => Array
+        (
+            [data] => [BASE64_DATA]
+            [name] => 00588aa675ad27e91e6e2af0263f0631_archive_1580383050.jpg
+        )
+
+)
 ```
+When you save the file to disk, make sure you decode it from base64 to binary!
 
 There is an example script on the contrib folder which has a fully working PHP example. https://github.com/theyosh/TerrariumPI/blob/master/contrib/receiving_webhook.php
