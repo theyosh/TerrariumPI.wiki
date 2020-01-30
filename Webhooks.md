@@ -48,3 +48,5 @@ object(stdClass)#1 (15) {
   string(8) "wemotest"
 }
 ```
+
+There is an example script on the contrib folder which has a fully working PHP example. https://github.com/theyosh/TerrariumPI/blob/master/contrib/receiving_webhook.php
