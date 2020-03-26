@@ -26,3 +26,18 @@ ImportError: numpy.core.multiarray failed to import
 ```
 
 Run the following command: `sudo pip3 uninstall -y numpy`
+
+# Raspberry PI Zero
+It is known that with Raspberry PI Zero, you need to run the software as user root. This is needed to readout the GPIO pins. It is unclear why this is needed. But at the moment, there is no work around for it. 
+
+So if you use a Raspberry PI Zero, you need to run the software as user root. This can be done by changing the startup file ([start.sh](https://github.com/theyosh/TerrariumPI/blob/master/start.sh#L4)) from:
+
+```python
+# Some settings
+RUN_AS_USER="pi"
+```
+to
+```python
+# Some settings
+RUN_AS_USER="root"
+```
