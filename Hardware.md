@@ -19,6 +19,19 @@ example output i2cdetect -y 1:
 20: -- -- -- -- -- -- -- -- -- 29 -- 2b -- -- -- --
 30: -- -- -- -- -- -- -- -- -- -- -- -- -- -- -- --
 ```
+You can create multiple I2C busses: https://www.instructables.com/id/Raspberry-PI-Multiple-I2c-Devices/
+To use a different I2C bus then 1, add ',[I2C_BUS_NR]' to the device address.
+
+When you get the following response:
+```
+     0  1  2  3  4  5  6  7  8  9  a  b  c  d  e  f
+00:          03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f
+10: 10 11 12 13 14 15 16 17 18 19 1a 1b 1c 1d 1e 1f
+20: 20 21 22 23 24 25 26 27 28 29 2a 2b 2c 2d 2e 2f
+30: 30 31 32 33 34 35 36 37 38 39 3a 3b 3c 3d 3e 3f
+```
+Then there is an issue with your I2C bus. Either disconnect the last attached device or pull the power from the Pi and then restart.
+
 ## Analog sensors
 It is possible to add analog sensors to TerrariumPI. But as TerrariumPI is only has a digital GPIO ports, an extra add on is needed to add analog ports. For now the [RaspIO Analog Zero](https://rasp.io/analogzero/) is known to work. But any MCP3008 based board should work.
 
@@ -107,7 +120,7 @@ See [temperature](#chirp)
 See [temperature](#miflora)
 
 ### YTXX
-Use GPIO number for reading out the state. This will be used to read out the digital state of the sensor. This is either on or off. Where on is enough moisture, and off to low moisture. You have to calibrate the sensor with the on board potentiometer.
+Use GPIO number for reading out the state. This will be used to read out the digital state of the sensor. This is either on or off. Where on is enough moisture, and off to low moisture. You have to calibrate the sensor with the on board potentiate meter.
 
 **setting value:** `[GPIO_pin],[GPIO_power_pin]` where GPIO_power_pin is optional to use for [power saving](#gpio-power-saving)
 
@@ -178,12 +191,12 @@ Switch
 ### EG-PM2
 This is a USB enabled power switch that can operate 4 power outlets. Currently there is only support for one USB power device with 4 outlets.
 
-**setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
+**setting value:** `[SOCKET_NR]` where [SOCKET_NR] is from 1 to 4
 
 ### Denkovi
 Another USB enabled power switch that used is: https://denkovi.com/usb-relay-board-four-channels-for-home-automation. For the old v1 versions, select hardware type **FDTI**. For the newer V2 versions, see [here](https://github.com/theyosh/TerrariumPI/blob/master/DenkoviRelayCommandLineTool/README.md)
 
-**setting value:** [SOCKET_NR] where [SOCKET_NR] is from 1 to 4
+**setting value:** `[SOCKET_NR],[BOARD_NR]` where [SOCKET_NR] is from 1 to 8 and [BOARD_NR] is optional
 
 ## Remote
 
