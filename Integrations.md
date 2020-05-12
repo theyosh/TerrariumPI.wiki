@@ -43,5 +43,5 @@ Source is /api/sensors/[XYZ]:
 Then with Home Assistant value templating you sould get the current value with:
 
 ```
-'{{ value_json['sensors'][0]['current'] }}'
+"{{ value_json['sensors'][0]['current'] }}"
 ```
