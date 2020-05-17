@@ -76,6 +76,8 @@ The software will auto detect and add any nearby devices within about 3 - 5 mete
 ### DHT22
 DHTXX and AM2302 are supported through GPIO. Make sure you have the sensor connected correctly and using the right resistor. These sensors are a bit sensitive and can break easily.
 
+Also some manufactures are better then others. https://github.com/adafruit/Adafruit_CircuitPython_DHT/issues/40
+
 **setting value:** `[GPIO_pin]`
 
 **Debugging:** ...
