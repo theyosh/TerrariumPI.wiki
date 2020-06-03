@@ -98,6 +98,12 @@ This is a temperature and humidity sensor in one device. This device has no opti
 
 **Debugging:** ...
 
+### BME280
+This sensor is very small and should be ordered on a board that has an I2C connection. Then you can connect it to the [I2C bus](#i2c-bus) and enter the bus address to use the sensor.
+ 
+**setting value:** `[I2C_address],[I2C_bus]` where I2C_bus is optional
+
+**Debugging:** ...
 
 ## Humidity
 
@@ -112,6 +118,9 @@ This sensor is currently only supported through OWFS.
 ### SHT2X
 
 See [temperature](#sht2X)
+
+### BME280
+See [temperature](#BME280)
 
 ## Moisture 
 
