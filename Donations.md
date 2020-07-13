@@ -2,6 +2,7 @@ If you like to donate me for developing this software, you are free to do so and
 
 You can donate through:
 
+- <a href="https://www.buymeacoffee.com/theyosh" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/lato-blue.png" alt="Buy Me A Coffee" height="30"></a>
 - Paypal: paypal@theyosh.nl
 - Monero: 42wnSZopYj52kwQFM9sNaZRaCmoT3Q9MEFKKsbbgqfD6CpwQM3RwLTp2jLPiB35EX7NEZLSvk2TrMi7WTcxvGps4LrtPPj5
 - Ether: 
