@@ -105,6 +105,13 @@ This sensor is very small and should be ordered on a board that has an I2C conne
 
 **Debugging:** ...
 
+### MLX90614
+This is a temperature sensor that can measure two temperatures. It measures the ambient temperature and with IR object temperature. This sensor is connected to the I2C bus. You can read out and use both temperatures in TerrariumPI
+
+**setting value:** `[I2C_address],[I2C_bus],[type]` where I2C_bus is optional, and type is 'a' for ambient temperature or 'o' for object(default)
+
+**Debugging:** ...
+
 ## Humidity
 
 ### AM2302
