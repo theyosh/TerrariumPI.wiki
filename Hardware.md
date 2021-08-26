@@ -1,3 +1,6 @@
+**This Hardware is for TerrariumPI version 3.X only! For TerrariumPI version 4.x go <https://theyosh.github.io/TerrariumPI/hardware/>**
+***
+
 Here is a list of hardware that are supported by TerrariumPI
 
 # GPIO Pin setup
