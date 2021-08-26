@@ -1,3 +1,6 @@
+**This FAQ is for TerrariumPI version 3.X only! For TerrariumPI version 4.x go <https://theyosh.github.io/TerrariumPI/faq/>**
+***
+
 ## What is the default login
 The default login name is **admin** with password **password**. Make sure you change it after installation at the system setting page.
 
