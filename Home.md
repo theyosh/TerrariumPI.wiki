@@ -1,5 +1,5 @@
 ## Attention
-The information on this Wiki is for TerrariumPI version 3 only!
+The information on this Wiki is for **TerrariumPI version 3** only!
 
 Documentation and Wiki for TerrariumPI version 4 can be found at: https://theyosh.github.io/TerrariumPI/
 
